@@ -232,7 +232,7 @@ DumpModeSelect:
 		and #BUTTON_SELECT
 		beq :+
 		
-		lda RewriteMode									; toggle rewrite mode on up/down press
+		lda RewriteMode									; toggle rewrite mode on select press
 		eor #$01
 		sta RewriteMode
 		jsr QueueWriteProtectMessage
